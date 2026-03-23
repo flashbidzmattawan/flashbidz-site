@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FlashBidz</title>
+<style>
+body { font-family: Arial; background: #111; color: white; text-align: center; }
+h1 { color: red; }
+.box { background: #222; padding: 20px; margin: 20px; border-radius: 10px; }
+button { padding: 10px; background: red; color: white; border: none; }
+</style>
+</head>
+<body>
+
+<h1>FlashBidz Online Auctions</h1>
+
+<div class="box">
+<h2>Current Auction</h2>
+<p>Ends Thursday at 8PM</p>
+<p><strong>Item:</strong> Popcorn Machine</p>
+<p><strong>Current Bid:</strong> $25</p>
+<input type="number" placeholder="Enter bid">
+<br><br>
+<button>Place Bid</button>
+</div>
+
+<div class="box">
+<h2>Pick Up Info</h2>
+<p>51797 Co Rd 652<br>Mattawan, MI</p>
+<p>Sunday 11–3<br>Monday 3–5:30</p>
+</div>
+
+</body>
+</html>
